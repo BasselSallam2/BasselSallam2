@@ -94,12 +94,3 @@ An AI-powered platform for chat and image generation with role-based plans.
 </td>
 </tr>
 </table>
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BasselSallam2&show_icons=true&count_private=true&theme=github_dark&hide_border=true" />
-<img height="170" src="https://streak-stats.demolab.com?user=BasselSallam2&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%"/>
