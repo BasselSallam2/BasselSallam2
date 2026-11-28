@@ -40,7 +40,7 @@ I build and run production systems end to end: backend services, cloud infrastru
 </tr>
 </table>
 
-<p align="center"><sub>🎓 Computer & Systems Engineering, Ain Shams University (2023)</sub></p>
+<p align="center"><sub>🎓  Ain Shams University (2023)</sub></p>
 
 ## 🛠️ Tech Stack
 
